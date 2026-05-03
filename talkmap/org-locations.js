@@ -1,22 +1,12 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.5074456,
-    -0.1277653
-  ],
-  [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7879363,
-    -122.4075201
-  ],
-  [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
-  ],
-  [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
+    "Conference Proceeding talk in 2023 World Engineering Education Forum - Global Engineering Deans Council (WEEF-GEDC)<br />Tecnologico de Monterrey; Los Angeles, CA",
     34.0536909,
     -118.242766
+  ],
+  [
+    "Conference Proceeding Talk in X IEEE World Engineering Education Conference (EDUNINE2026)<br />Tecnologico de Monterrey; Ciudad de Mexico, Mexico",
+    19.4326296,
+    -99.1331785
   ]
 ];
